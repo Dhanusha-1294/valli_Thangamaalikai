@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Valli Thangamallikai Jewellery</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background:#fffaf3;
+  color:#333;
+}
+
+/* Header */
+header{
+  background:linear-gradient(to right,#d4af37,#f5deb3);
+  padding:15px 30px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  position:sticky;
+  top:0;
+  z-index:1000;
+}
+
+header img{
+  width:80px;
+  height:80px;
+  border-radius:50%;
+}
+
+nav a{
+  margin-left:20px;
+  text-decoration:none;
+  color:#000;
+  font-weight:500;
+}
+
+nav a:hover{
+  color:#fff;
+}
+
+/* Hero */
+.hero{
+  text-align:center;
+  padding:60px 20px;
+}
+
+.hero h1{
+  font-size:32px;
+  color:#b8860b;
+}
+
+.hero p{
+  margin-top:10px;
+  font-size:16px;
+}
+
+/* Sections */
+section{
+  padding:50px 20px;
+  max-width:1000px;
+  margin:auto;
+}
+
+section h2{
+  text-align:center;
+  margin-bottom:30px;
+  color:#b8860b;
+}
+
+/* Services */
+.services{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}
+
+.service-box{
+  background:#fff;
+  padding:20px;
+  border-radius:12px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+  text-align:center;
+}
+
+.service-box:hover{
+  transform:translateY(-5px);
+  transition:0.3s;
+}
+
+/* Contact */
+.contact-box{
+  text-align:center;
+  background:#fff;
+  padding:30px;
+  border-radius:15px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+.contact-box p{
+  margin:10px 0;
+}
+
+/* Footer */
+footer{
+  background:#d4af37;
+  color:#000;
+  text-align:center;
+  padding:15px;
+  margin-top:40px;
+}
+
+/* Responsive */
+@media(max-width:600px){
+  nav{
+    display:none;
+  }
+  .hero h1{
+    font-size:24px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Header -->
+<header>
+  <img src="valliimg.jpg" alt="logo">
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- Hero -->
+<div class="hero">
+  <h1>Valli Thangamallikai Jewellery</h1>
+  <p>Traditional | Bridal | Custom Jewellery Designs</p>
+</div>
+
+<!-- About -->
+<section id="about">
+  <h2>About Us</h2>
+  <p style="text-align:center;">
+    Valli Thangamallikai Jewellery offers elegant and traditional gold jewellery
+    designs for weddings and special occasions.  
+    Quality, trust and customer satisfaction are our pride.
+  </p>
+</section>
+
+<!-- Services -->
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="services">
+    <div class="service-box">
+      <h3>Bridal Jewellery</h3>
+      <p>Exclusive bridal collections for your special day.</p>
+    </div>
+    <div class="service-box">
+      <h3>Custom Design</h3>
+      <p>Design your dream jewellery with us.</p>
+    </div>
+    <div class="service-box">
+      <h3>Traditional Gold Sets</h3>
+      <p>Authentic traditional designs with modern finish.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <h2>Contact Us</h2>
+  <div class="contact-box">
+    <p><strong>📍 Location:</strong> Tamil Nadu</p>
+    <p><strong>📞 Phone:</strong> +91 9629361627</p>
+    <p><strong>📧 Email:</strong> vallithangamallikai@gmail.com</p>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  © 2026 Valli Thangamallikai Jewellery | All Rights Reserved
+</footer>
+
+<script>
+// Simple JS (future use)
+console.log("Valli Thangamallikai Website Loaded");
+</script>
+
+</body>
+</html>
